@@ -445,6 +445,141 @@ tbody td:first-child {
   font-size: 0.6rem;
 }
 
+/* ── Form Ulasan ── */
+.review-form {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #E2C27D;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: #2E2E3E;
+  border: 1px solid #2E2E3E;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: #F5F0E8;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #E2C27D;
+}
+
+.form-group input.invalid,
+.form-group select.invalid,
+.form-group textarea.invalid {
+  border-color: #d97b6c;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.error-text {
+  font-size: 0.8rem;
+  color: #d97b6c;
+  min-height: 1em;
+}
+
+.btn-primary {
+  align-self: flex-start;
+  background: #E2C27D;
+  color: #0D0D0D;
+  border: none;
+  border-radius: 999px;
+  padding: 0.8rem 2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #f0d9a0;
+  transform: translateY(-2px);
+}
+
+.form-success {
+  font-size: 0.9rem;
+  color: #E2C27D;
+  min-height: 1.2em;
+}
+
+/* ── Daftar Ulasan ── */
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.review-empty {
+  color: #7C7C8A;
+  font-size: 0.9rem;
+}
+
+.review-card {
+  background: #2E2E3E;
+  border: 1px solid rgba(226, 194, 125, 0.08);
+  border-radius: 12px;
+  padding: 1.4rem 1.6rem;
+}
+
+.review-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.review-card-head h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: #F5F0E8;
+}
+
+.review-stars {
+  color: #E2C27D;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.review-body {
+  color: #D0C9BC;
+  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.review-meta {
+  color: #7C7C8A;
+  font-size: 0.8rem;
+}
+
 /* ── Footer ── */
 footer {
   background: #0D0D0D;

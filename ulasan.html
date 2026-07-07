@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frame & Scene — Ulasan Pengunjung</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <span class="nav-logo">Frame <span>&</span> Scene</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="film.html">Film</a></li>
+      <li><a href="photography.html">Photography</a></li>
+      <li><a href="ulasan.html" class="active">Ulasan</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Hero Ulasan ── -->
+  <section class="hero" style="min-height: 45vh;">
+    <div class="hero-content">
+      <p class="hero-eyebrow">💬 Halaman Ulasan</p>
+      <h1>Ceritakan<br><em>pendapatmu.</em></h1>
+      <p class="hero-desc">
+        Pernah nonton film atau lihat foto yang berkesan? <mark>Tinggalkan ulasanmu</mark>
+        di sini  tentang film favoritmu, atau bahkan tentang foto-foto di galeri Frame & Scene.
+      </p>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Form Ulasan ── -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-label">Tulis Ulasan</span>
+      <h2>Bagikan pendapatmu</h2>
+      <p>Isi form di bawah ini. Ulasan yang sudah dikirim akan tersimpan otomatis di browser kamu.</p>
+    </div>
+
+    <form id="review-form" class="review-form" novalidate>
+
+      <div class="form-group">
+        <label for="reviewer-name">Nama</label>
+        <input type="text" id="reviewer-name" name="reviewer-name" placeholder="Nama kamu" />
+        <span class="error-text" id="error-name"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="review-title">Judul Film / Foto yang Direview</label>
+        <input type="text" id="review-title" name="review-title" placeholder="Contoh: Interstellar, atau Golden Hour" />
+        <span class="error-text" id="error-title"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="review-rating">Rating</label>
+        <select id="review-rating" name="review-rating">
+          <option value="">-- Pilih rating --</option>
+          <option value="5">★★★★★ (5) — Luar biasa</option>
+          <option value="4">★★★★☆ (4) — Bagus</option>
+          <option value="3">★★★☆☆ (3) — Cukup</option>
+          <option value="2">★★☆☆☆ (2) — Kurang</option>
+          <option value="1">★☆☆☆☆ (1) — Tidak suka</option>
+        </select>
+        <span class="error-text" id="error-rating"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="review-text">Ulasan</label>
+        <textarea id="review-text" name="review-text" rows="4" placeholder="Tulis pendapatmu di sini, minimal 10 karakter..."></textarea>
+        <span class="error-text" id="error-text"></span>
+      </div>
+
+      <button type="submit" class="btn-primary">Kirim Ulasan</button>
+      <p class="form-success" id="form-success"></p>
+    </form>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Daftar Ulasan Tersimpan ── -->
+  <section class="section section-alt">
+    <div class="section-header">
+      <span class="section-label">Ulasan Masuk</span>
+      <h2>Apa kata mereka</h2>
+    </div>
+
+    <div class="review-list" id="review-list">
+      <!-- Ulasan akan dirender di sini oleh JavaScript -->
+      <p class="review-empty" id="review-empty">Belum ada ulasan. Jadilah yang pertama menulis!</p>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p> Frame & Scene</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="film.html">Film</a></li>
+      <li><a href="photography.html">Photography</a></li>
+      <li><a href="ulasan.html">Ulasan</a></li>
+    </ul>
+  </footer>
+
+  <script src="ulasan.js"></script>
+
+</body>
+</html>
